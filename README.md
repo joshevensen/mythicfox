@@ -2,7 +2,10 @@
 
 [![CI](https://github.com/joshevensen/mythicfox/actions/workflows/ci.yml/badge.svg)](https://github.com/joshevensen/mythicfox/actions/workflows/ci.yml)
 
-Personal admin tool for the Mythic Fox Games TCGPlayer storefront. Single-operator Laravel app — order import from TCGPlayer CSV/PDF exports, inventory + pricing management, packing-slip rendering, and a small public marketing site.
+Mythic Fox Games is my trading card game (TCG) business, and this app serves two roles:
+
+1. **Business website** — the public-facing site for Mythic Fox Games (homepage, sell-to-us, privacy, and terms pages).
+2. **TCG trading operations tool** — a private, single-operator admin I use to run the business day to day: importing TCGPlayer orders from CSV/PDF exports, managing the card catalog, inventory, and pricing, and rendering packing slips.
 
 See [docs/saas-design.md](docs/saas-design.md) for the full design.
 
